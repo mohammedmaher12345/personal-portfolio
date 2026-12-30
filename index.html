@@ -1,228 +1,396 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammed Jendieh | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Jendieh — Android &amp; UI/UX Designer</title>
+<meta name="description" content="Mohammed Maher Jendieh — software engineering student at UCAS, Gaza. Android apps in Java and mobile UI/UX case studies in Figma.">
+<meta name="author" content="Mohammed Maher Jendieh">
+<meta name="theme-color" content="#fbf9f6" id="themeColor">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohammed Jendieh — Android &amp; UI/UX Designer">
+<meta property="og:description" content="Software engineering student at UCAS, Gaza. Android apps in Java, mobile UI/UX case studies in Figma.">
+<meta property="og:image" content="images/project-1.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121518'/%3E%3Ctext x='50%25' y='56%25' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='600' fill='%23fbf9f6' text-anchor='middle' dominant-baseline='middle'%3EMJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+  // Apply the saved theme before first paint, so there is no flash.
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.dataset.theme = theme;
+    } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-    <header>
-        <h1>Mohammed Maher Jendieh</h1>
-        <p>Android/Java Developer &amp; UI/UX Designer</p>
-        <nav aria-label="Main navigation">
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">MJ</span>
+      <span class="brand-name">Mohammed Jendieh</span>
+    </a>
 
-    <main>
-        <section id="home">
-            <h2>Introduction</h2>
-            <img src="images/profile.png" alt="Portrait of Mohammed Jendieh in a dark suit, smiling" width="300">
-            <p>
-                Hello, I'm Mohammed Maher Jendieh, a software engineering student
-                who enjoys building mobile apps and designing their interfaces.
-                I work with Java for Android development and with Figma for UI/UX design.
-                I like turning an idea into a clear design and then into a working product.
-                I'm always looking for new projects that help me grow.
-            </p>
-            <p>
-                <strong>Current status:</strong> Software Engineering student at the
-                University College of Applied Sciences (UCAS).
-            </p>
-        </section>
+    <nav class="site-nav" id="siteNav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
 
-        <section id="about">
-            <h2>About Me</h2>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4.2"></circle>
+          <path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"></path>
+        </svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M20.5 14.4A8.6 8.6 0 0 1 9.6 3.5a8.7 8.7 0 1 0 10.9 10.9z"></path>
+        </svg>
+      </button>
 
-            <h3>Background</h3>
-            <p>
-                I'm a software engineering student at UCAS in Gaza. I've worked on
-                Java OOP projects, SQL Server database design, and mobile app
-                UI/UX case studies published on Behance.
-            </p>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">
+        <span class="menu-btn-bars" aria-hidden="true"></span>
+        <span class="menu-btn-label">Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
 
-            <h3>Interests</h3>
-            <p>
-                I'm interested in mobile app design, user experience, and
-                building clean, reliable software. I also enjoy football games.
-            </p>
+<main id="main">
 
-            <h3>Career Objectives</h3>
-            <p>
-                I'm a passionate developer driven by a simple principle: if you build
-                a system or write code, do it right and build it to last. I want to
-                work on dynamic technical teams where clear communication and strong
-                collaboration drive success, and to turn complex logic and ideas into
-                real products that make life easier for users.
-            </p>
-
-            <h3>Currently Learning</h3>
-            <p>
-                I'm learning web development, starting with HTML, and continuing
-                to improve my Android and cutting-edge development skills.
-            </p>
-        </section>
-
-        <section id="skills">
-            <h2>Skills</h2>
-
-            <h3>Programming Languages</h3>
-            <ul>
-                <li>Java</li>
-                <li>T-SQL</li>
-                <li>HTML5</li>
-            </ul>
-
-            <h3>Tools</h3>
-            <ul>
-                <li>Android Studio</li>
-                <li>Figma</li>
-                <li>SQL Server Management Studio (SSMS)</li>
-                <li>VS Code</li>
-                <li>Git &amp; GitHub</li>
-            </ul>
-
-            <h3>Design</h3>
-            <ul>
-                <li>UI/UX Design</li>
-                <li>Prototyping</li>
-                <li>Case Study Writing</li>
-            </ul>
-        </section>
-
-        <section id="projects">
-            <h2>Projects</h2>
-
-            <article>
-                <h3>Al-Bayt</h3>
-                <img src="images/project-2.jpg" alt="Al-Bayt restaurant ordering app welcome screen" width="400">
-                <p>
-                    A table-side ordering app for restaurants, designed as a
-                    UI/UX case study with a yellow-and-black design system.
-                </p>
-                <p><strong>Technologies:</strong> Figma, Google Stitch</p>
-                <p>
-                    <a href="https://www.behance.net/gallery/254467727/Al-Bayt-Restaurant-Ordering-App-UXUI"
-                       target="_blank" rel="noopener noreferrer">View case study on Behance</a>
-                </p>
-            </article>
-
-            <article>
-                <h3>MediCare Connect</h3>
-                <img src="images/project-1.jpg" alt="MediCare Connect doctor booking app onboarding screen" width="400">
-                <p>
-                    A healthcare app that helps patients find trusted doctors and
-                    book appointments, designed as a UI/UX case study with 18 screens.
-                </p>
-                <p><strong>Technologies:</strong> Figma</p>
-                <p>
-                    <a href="https://www.behance.net/gallery/253666495/UI-Design-UX-Design-Mobile-App-Healthcare-App"
-                       target="_blank" rel="noopener noreferrer">View case study on Behance</a>
-                </p>
-            </article>
-
-            <article>
-                <h3>Mooody</h3>
-                <img src="images/project-3.png" alt="Mooody mood-tracking app showing six mood screens" width="400">
-                <p>
-                    A mood-tracking app UI that asks "What's your mood today?" with
-                    six mood screens (Happy, Sad, Angry, Sleepy, Calm, Shopping),
-                    each with its own character and color.
-                </p>
-                <p><strong>Technologies:</strong> Figma</p>
-                <p>
-                    <a href="https://www.behance.net/gallery/257467721/Moody-Mood-Tracking-App-UI-Design"
-                       target="_blank" rel="noopener noreferrer">View project on Behance</a>
-                </p>
-            </article>
-        </section>
-
-        <section id="education">
-            <h2>Education</h2>
-            <table border="1">
-                <caption>My educational background</caption>
-                <thead>
-                    <tr>
-                        <th>Institution</th>
-                        <th>Degree</th>
-                        <th>Field of Study</th>
-                        <th>Start Year</th>
-                        <th>Graduation Year</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>University College of Applied Sciences (UCAS)</td>
-                        <td>Bachelor's Degree</td>
-                        <td>Software Engineering</td>
-                        <td>2025</td>
-                        <td>2029 (expected)</td>
-                    </tr>
-                    <tr>
-                        <td>Jamal Abdel Nasser School for Boys</td>
-                        <td>High School Diploma</td>
-                        <td>Scientific Stream</td>
-                        <td>2022</td>
-                        <td>2025</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-
-        <section id="contact">
-            <h2>Contact</h2>
-
-            <form action="#" method="post">
-                <p>
-                    <label for="fullname">Full Name</label><br>
-                    <input type="text" id="fullname" name="fullname" required>
-                </p>
-                <p>
-                    <label for="email">Email Address</label><br>
-                    <input type="email" id="email" name="email" required>
-                </p>
-                <p>
-                    <label for="subject">Subject</label><br>
-                    <input type="text" id="subject" name="subject">
-                </p>
-                <p>
-                    <label for="message">Message</label><br>
-                    <textarea id="message" name="message" rows="5" cols="40" required></textarea>
-                </p>
-                <button type="submit">Send Message</button>
-            </form>
-                   <h3>Find me online</h3>
-                  <p>Email: <a href="mailto:mohammedjendieh68@gmail.com">mohammedjendieh68@gmail.com</a></p>
-            <ul>
-                <li><a href="https://www.linkedin.com/in/mohammed-maher-715b46426" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                <li><a href="https://github.com/mohammedmaher12345" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                <li><a href="https://www.behance.net/jundiya" target="_blank" rel="noopener noreferrer">Behance</a></li>
-            </ul>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Mohammed Maher Jendieh. All rights reserved.</p>
-        <nav aria-label="Footer navigation">
-            <a href="#home">Home</a> |
-            <a href="#projects">Projects</a> |
-            <a href="#contact">Contact</a>
-        </nav>
-        <p>
-            <a href="https://github.com/mohammedmaher12345" target="_blank" rel="noopener noreferrer">GitHub</a> |
-            <a href="https://www.linkedin.com/in/mohammed-maher-715b46426" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Software Engineering Student · UCAS, Gaza</p>
+        <h1>Mohammed<br>Maher Jendieh</h1>
+        <p class="role">Android / Java Developer &amp; UI/UX Designer</p>
+        <p class="lede">
+          I build mobile apps and design their interfaces. I work with Java for
+          Android development and Figma for UI/UX, turning an idea into a clear
+          design and then into a working product.
         </p>
-    </footer>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#work">View selected work</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+        <ul class="hero-meta" aria-label="Core tools">
+          <li>Java</li>
+          <li>Android Studio</li>
+          <li>Figma</li>
+          <li>T-SQL</li>
+        </ul>
+      </div>
 
+      <figure class="portrait">
+        <img src="images/profile.png" alt="Portrait of Mohammed Jendieh in a dark suit, smiling" width="1536" height="1024">
+        <figcaption>Gaza, Palestine</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2>Mobile products, from first sketch to final screen</h2>
+        <p class="section-note">Three UI/UX case studies, published on Behance. Each one covers the flow, the design system and the final screens.</p>
+      </div>
+
+      <div class="work-grid">
+
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="images/project-2.jpg" alt="Al-Bayt restaurant ordering app welcome screen" width="1000" height="575" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Al-Bayt</h3>
+              <span class="card-kind">UI/UX case study</span>
+            </div>
+            <p>A table-side ordering app for restaurants, built on a yellow-and-black design system.</p>
+            <ul class="tags">
+              <li>Figma</li>
+              <li>Google Stitch</li>
+            </ul>
+            <a class="card-link" href="https://www.behance.net/gallery/254467727/Al-Bayt-Restaurant-Ordering-App-UXUI" target="_blank" rel="noopener noreferrer">
+              View case study <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="images/project-1.jpg" alt="MediCare Connect doctor booking app onboarding screen" width="1000" height="575" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>MediCare Connect</h3>
+              <span class="card-kind">UI/UX case study</span>
+            </div>
+            <p>A healthcare app that helps patients find trusted doctors and book appointments, designed across 18 screens.</p>
+            <ul class="tags">
+              <li>Figma</li>
+            </ul>
+            <a class="card-link" href="https://www.behance.net/gallery/253666495/UI-Design-UX-Design-Mobile-App-Healthcare-App" target="_blank" rel="noopener noreferrer">
+              View case study <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="images/project-3.png" alt="Mooody mood-tracking app showing six mood screens" width="1230" height="1278" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Mooody</h3>
+              <span class="card-kind">Mobile UI</span>
+            </div>
+            <p>A mood-tracking app that asks “What’s your mood today?” across six screens, each with its own character and colour.</p>
+            <ul class="tags">
+              <li>Figma</li>
+            </ul>
+            <a class="card-link" href="https://www.behance.net/gallery/257467721/Moody-Mood-Tracking-App-UI-Design" target="_blank" rel="noopener noreferrer">
+              View project <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <div class="section-head reveal">
+        <p class="eyebrow">Profile</p>
+        <h2>About me</h2>
+      </div>
+      <div class="about-copy reveal">
+        <p class="about-lead">
+          I’m a software engineering student at the University College of Applied
+          Sciences (UCAS) in Gaza. I’ve worked on Java OOP projects, SQL Server
+          database design, and mobile app UI/UX case studies published on Behance.
+        </p>
+        <p>
+          I’m a developer driven by a simple principle: if you build a system or
+          write code, do it right and build it to last. I want to work on dynamic
+          technical teams where clear communication and strong collaboration drive
+          success, and to turn complex logic and ideas into real products that make
+          life easier for users.
+        </p>
+
+        <div class="now">
+          <h3>Right now</h3>
+          <ul>
+            <li><span>Learning</span> Web development, starting with HTML, alongside Android and modern development practice.</li>
+            <li><span>Interested in</span> Mobile app design, user experience, and clean, reliable software.</li>
+            <li><span>Off screen</span> Football.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Skills</p>
+        <h2>What I work with</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill reveal">
+          <h3>Programming</h3>
+          <ul>
+            <li>Java</li>
+            <li>T-SQL</li>
+            <li>HTML5</li>
+          </ul>
+        </div>
+        <div class="skill reveal">
+          <h3>Tools</h3>
+          <ul>
+            <li>Android Studio</li>
+            <li>Figma</li>
+            <li>SQL Server Management Studio</li>
+            <li>VS Code</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+        </div>
+        <div class="skill reveal">
+          <h3>Design</h3>
+          <ul>
+            <li>UI/UX design</li>
+            <li>Prototyping</li>
+            <li>Case study writing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section" id="education">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Education</p>
+        <h2>Where I studied</h2>
+      </div>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="timeline-years">2025 — 2029</span>
+          <div class="timeline-body">
+            <h3>University College of Applied Sciences (UCAS)</h3>
+            <p>Bachelor’s degree, Software Engineering · expected 2029</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="timeline-years">2022 — 2025</span>
+          <div class="timeline-body">
+            <h3>Jamal Abdel Nasser School for Boys</h3>
+            <p>High school diploma, scientific stream</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-contact" id="contact">
+    <div class="wrap contact-inner reveal">
+      <p class="eyebrow">Contact</p>
+      <h2>Let’s build something.</h2>
+      <p class="contact-lede">
+        Have a project, a question or an opportunity? Email is the fastest way
+        to reach me.
+      </p>
+      <a class="mail" href="mailto:mohammedjendieh68@gmail.com">mohammedjendieh68@gmail.com</a>
+
+      <ul class="socials">
+        <li><a href="https://www.linkedin.com/in/mohammed-maher-715b46426" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/mohammedmaher12345" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.behance.net/jundiya" target="_blank" rel="noopener noreferrer">Behance <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year">2026</span> Mohammed Maher Jendieh</p>
+    <nav aria-label="Footer">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Theme toggle
+  var root = document.documentElement;
+  var themeBtn = document.getElementById('themeToggle');
+  var themeMeta = document.getElementById('themeColor');
+  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+
+  function paintTheme(theme) {
+    root.dataset.theme = theme;
+    var dark = theme === 'dark';
+    themeBtn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    themeBtn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    if (themeMeta) themeMeta.setAttribute('content', dark ? '#0e1114' : '#fbf9f6');
+  }
+
+  paintTheme(root.dataset.theme || 'light');
+
+  themeBtn.addEventListener('click', function () {
+    var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    paintTheme(next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
+  mq.addEventListener('change', function (e) {
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (err) {}
+    if (!saved) paintTheme(e.matches ? 'dark' : 'light');
+  });
+
+  // Mobile menu
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  btn.addEventListener('click', function () {
+    var open = document.body.classList.toggle('nav-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      document.body.classList.remove('nav-open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Sticky header state + active section link
+  var header = document.getElementById('siteHeader');
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = links.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  function onScroll() {
+    header.classList.toggle('is-stuck', window.scrollY > 8);
+
+    var current = null;
+    sections.forEach(function (s) {
+      if (s.getBoundingClientRect().top <= 120) current = s;
+    });
+    links.forEach(function (a) {
+      var match = current && a.getAttribute('href') === '#' + current.id;
+      if (match) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Reveal on scroll
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+
+    document.querySelectorAll('.reveal').forEach(function (el, i) {
+      el.style.transitionDelay = Math.min(i % 3, 2) * 60 + 'ms';
+      io.observe(el);
+    });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) {
+      el.classList.add('is-in');
+    });
+  }
+</script>
 </body>
 </html>
